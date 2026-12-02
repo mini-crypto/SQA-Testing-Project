@@ -1,0 +1,5 @@
+{
+  "invalidPassword": { "username": "admin", "password": "wrong123" },
+  "invalidUsername": { "username": "wronguser", "password": "password" },
+  "newRoom": { "type": "Double", "accessible": true, "price": "150" }
+}

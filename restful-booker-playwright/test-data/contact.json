@@ -1,0 +1,17 @@
+{
+  "valid": {
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "phone": "01234567890",
+    "subject": "Booking enquiry",
+    "message": "I would like to enquire about room availability for next month."
+  },
+  "invalidEmail": "john.smith.example.com",
+  "boundary": {
+    "phoneBelowMin": "0123456789",
+    "phoneAtMin": "01234567890",
+    "subjectBelowMin": "Help",
+    "messageBelowMinLength": 19,
+    "messageAtMinLength": 20
+  }
+}

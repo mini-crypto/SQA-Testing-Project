@@ -1,0 +1,10 @@
+{
+  "stayNights": 2,
+  "guest": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "email": "jane.doe@example.com",
+    "phone": "01234567890"
+  },
+  "invalidEmail": "jane.doe.example.com"
+}
